@@ -1,0 +1,113 @@
+/* Importação de fonte moderna e formal */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --vue-green: #41b883;
+  --vue-green-dark: #34986b;
+  --vue-navy: #35495e;
+  --bg-page: #f4f7f6;
+  --bg-card: #ffffff;
+  --text-main: #2c3e50;
+  --text-muted: #5a6a7e;
+  --border-subtle: #e2e8f0;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+  line-height: 1.6;
+}
+
+/* Cartão principal */
+#app {
+  background-color: var(--bg-card);
+  max-width: 560px;
+  width: 100%;
+  padding: 48px 40px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(53, 73, 94, 0.08);
+  border-top: 5px solid var(--vue-green);
+  text-align: center;
+}
+
+/* Logo do Vue */
+#app img {
+  width: 90px;
+  height: auto;
+  margin-bottom: 24px;
+  transition: transform 0.3s ease;
+}
+
+#app img:hover {
+  transform: scale(1.05);
+}
+
+/* Título principal */
+#app h1 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--vue-navy);
+  margin-bottom: 32px;
+  letter-spacing: -0.02em;
+}
+
+/* Lista de recursos */
+#app ul {
+  list-style: none;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+#app li {
+  background-color: #f8fafc;
+  padding: 16px 20px;
+  border-radius: 8px;
+  border: 1px solid var(--border-subtle);
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+#app li:hover {
+  border-color: var(--vue-green);
+  box-shadow: 0 4px 12px rgba(65, 184, 131, 0.1);
+}
+
+/* Links */
+#app a {
+  color: var(--vue-green-dark);
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+#app a:hover {
+  color: var(--vue-navy);
+  border-bottom-color: var(--vue-navy);
+}
+
+/* Responsividade para telas menores */
+@media (max-width: 480px) {
+  #app {
+    padding: 32px 24px;
+  }
+
+  #app h1 {
+    font-size: 1.4rem;
+  }
+}
